@@ -1,0 +1,106 @@
+{
+  "dataset": "MovieLens 100K",
+  "split": "global chronological 70/15/15, timestamp ties assigned to later partition",
+  "counts": {
+    "train": 69997,
+    "validation": 15003,
+    "test": 15000
+  },
+  "cutoffs_unix": [
+    887039271,
+    891036423
+  ],
+  "positive_rating_threshold": 4,
+  "k": 10,
+  "validation_selection_metric": "NDCG@10",
+  "validation_trials": [
+    {
+      "weight": 0,
+      "users": 239,
+      "recall_at_k": 0.07160986911308728,
+      "ndcg_at_k": 0.23369239140949663,
+      "catalog_coverage": 0.08773045136681501,
+      "recommended_distinct": 138,
+      "eligible_catalog": 1573,
+      "cold_users": 134,
+      "cold_item_targets": 101,
+      "total_targets": 7939
+    },
+    {
+      "weight": 0.1,
+      "users": 239,
+      "recall_at_k": 0.07112172406427278,
+      "ndcg_at_k": 0.2341366481605982,
+      "catalog_coverage": 0.0845518118245391,
+      "recommended_distinct": 133,
+      "eligible_catalog": 1573,
+      "cold_users": 134,
+      "cold_item_targets": 101,
+      "total_targets": 7939
+    },
+    {
+      "weight": 0.25,
+      "users": 239,
+      "recall_at_k": 0.07118681007078137,
+      "ndcg_at_k": 0.23444824713602994,
+      "catalog_coverage": 0.07946598855689765,
+      "recommended_distinct": 125,
+      "eligible_catalog": 1573,
+      "cold_users": 134,
+      "cold_item_targets": 101,
+      "total_targets": 7939
+    },
+    {
+      "weight": 0.5,
+      "users": 239,
+      "recall_at_k": 0.07150378737520639,
+      "ndcg_at_k": 0.23351346286833688,
+      "catalog_coverage": 0.07374443738080101,
+      "recommended_distinct": 116,
+      "eligible_catalog": 1573,
+      "cold_users": 134,
+      "cold_item_targets": 101,
+      "total_targets": 7939
+    },
+    {
+      "weight": 1,
+      "users": 239,
+      "recall_at_k": 0.07314282055136553,
+      "ndcg_at_k": 0.2331278341082466,
+      "catalog_coverage": 0.06357279084551812,
+      "recommended_distinct": 100,
+      "eligible_catalog": 1573,
+      "cold_users": 134,
+      "cold_item_targets": 101,
+      "total_targets": 7939
+    }
+  ],
+  "chosen_weight": 0.25,
+  "baseline_test": {
+    "users": 212,
+    "recall_at_k": 0.08501004072038353,
+    "ndcg_at_k": 0.26672901505404106,
+    "catalog_coverage": 0.04668304668304668,
+    "recommended_distinct": 76,
+    "eligible_catalog": 1628,
+    "cold_users": 135,
+    "cold_item_targets": 59,
+    "total_targets": 8471
+  },
+  "two_stage_test": {
+    "users": 212,
+    "recall_at_k": 0.07159713816995902,
+    "ndcg_at_k": 0.26761080568057394,
+    "catalog_coverage": 0.07862407862407862,
+    "recommended_distinct": 128,
+    "eligible_catalog": 1628,
+    "cold_users": 135,
+    "cold_item_targets": 59,
+    "total_targets": 8471
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O"
+  },
+  "generated_at_unix": 1798529488
+}

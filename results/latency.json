@@ -1,0 +1,19 @@
+{
+  "requests": 500,
+  "warmup_requests": 20,
+  "concurrency": 1,
+  "endpoint": "http://127.0.0.1:8765/recommend",
+  "k": 10,
+  "user_sampling": "round-robin distinct test-period users sorted by ID",
+  "cold_user_requests": 298,
+  "p50_ms": 0.23645800320082344,
+  "p95_ms": 0.6487079990620259,
+  "p99_ms": 0.7649580002180301,
+  "max_ms": 0.9944170014932752,
+  "timing": "client-side HTTP on loopback, includes request, ranking, serialization and response",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O"
+  },
+  "run_at": "2026-12-29T07:32:33.639826+00:00"
+}
